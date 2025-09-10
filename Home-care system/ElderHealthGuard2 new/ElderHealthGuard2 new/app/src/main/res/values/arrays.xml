@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="physical_conditions">
+        <item>良好</item>
+        <item>一般</item>
+        <item>虚弱</item>
+        <item>术后恢复</item>
+        <item>慢性病管理</item>
+    </string-array>
+
+    <string-array name="camera_options">
+        <item>后置摄像头</item>
+        <item>前置摄像头</item>
+    </string-array>
+
+    <string-array name="report_tab_titles">
+        <item>当日报告</item>
+        <item>近一周</item>
+        <item>近一月</item>
+        <item>健康评估</item>
+    </string-array>
+
+        <declare-styleable name="CustomProgressBar">
+            <attr name="progress" format="integer|float" /> <!-- 按需选择类型 -->
+        </declare-styleable>
+</resources>

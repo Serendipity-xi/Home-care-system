@@ -1,0 +1,18 @@
+<!-- res/drawable/ic_blood_oxygen.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M12,5C5.37,5 0,10.37 0,17s5.37,12 12,12 12,-5.37 12,-12S18.63,5 12,5z"
+        android:strokeWidth="1"
+        android:strokeColor="#000000"/>
+
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M18,9l-7,10.5 -5,-4.5 1.5,-1.5 3.5,3 5.5,-7.5z"/>
+</vector>

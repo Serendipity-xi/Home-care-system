@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- 标题栏 -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="#F72585">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="健康评估"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/score_description"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="健康状态：优秀"
+                android:textColor="#4CAF50"
+                android:textSize="16sp"
+                android:layout_marginTop="8dp"
+                tools:text="健康状态：优秀"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- 评分环区域 -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginVertical="24dp"
+        android:gravity="center">
+        
+        <!-- 评分环背景 -->
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:id="@+id/score_indicator_background"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_gravity="center"
+            app:indicatorSize="180dp"
+            app:trackThickness="8dp"
+            app:trackColor="@color/progress_track"
+            app:indicatorColor="@color/progress_track"
+            android:progress="100"/>
+            
+        <!-- 评分环（动态部分） -->
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:id="@+id/score_indicator"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_gravity="center"
+            app:indicatorSize="180dp"
+            app:trackThickness="8dp"
+            app:trackColor="@android:color/transparent"
+            app:indicatorColor="@color/progress_high"
+            app:progress="92"/>
+            
+        <!-- 评分文本 -->
+        <TextView
+            android:id="@+id/score_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="92/100"
+            android:textColor="@color/progress_high"
+            android:textSize="24sp"
+            android:textStyle="bold"/>
+    </FrameLayout>
+
+    <!-- 评估指标 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="24dp"
+        android:paddingHorizontal="16dp">
+        
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="详细评估指标"
+            android:textColor="#333333"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp"/>
+        
+        <!-- 心率指标 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingVertical="8dp">
+            
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="心率健康"
+                android:textColor="#666666"/>
+                
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="95/100"
+                android:textColor="#4CAF50"/>
+        </LinearLayout>
+        
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:layout_width="match_parent"
+            android:layout_height="12dp"
+            app:indicatorColor="#4CAF50"
+            app:trackColor="#E0F7FF"
+            app:trackCornerRadius="6dp"
+            android:progress="95"/>
+            
+        <!-- 更多指标... -->
+    </LinearLayout>
+
+    <!-- 建议区域 -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        app:cardCornerRadius="16dp"
+        android:layout_marginTop="24dp"
+        app:cardElevation="2dp"
+        app:strokeColor="#4361EE"
+        app:strokeWidth="1dp">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp">
+            
+            <TextView
+                android:id="@+id/suggestions_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="您的健康状况非常优秀！继续保持均衡饮食和规律运动。\n\n建议：\n- 每周保持150分钟中等强度运动\n- 定期进行健康检查"
+                android:textColor="#333333"
+                android:textSize="16sp"
+                android:lineSpacingMultiplier="1.2"/>
+        </ScrollView>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

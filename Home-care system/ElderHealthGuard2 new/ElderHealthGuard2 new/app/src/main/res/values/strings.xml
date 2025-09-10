@@ -1,0 +1,347 @@
+<resources>
+    <string name="app_name">老年健康监护</string>
+
+    <!-- 底部导航 -->
+    <string name="title_health">健康数据</string>
+    <string name="title_monitor">视频监控</string>
+    <string name="title_home">首页</string>
+    <string name="title_alerts">告警中心</string>
+    <string name="title_profile">个人中心</string>
+
+    <!-- 健康数据 -->
+    <string name="heart_rate">心率</string>
+    <string name="blood_pressure">血压</string>
+    <string name="blood_oxygen">血氧</string>
+    <string name="temperature">室温</string>
+    <string name="weight">体重</string>
+    <string name="sleep">睡眠</string>
+    <string name="steps">步数</string>
+
+    <!-- 单位 -->
+    <string name="unit_bpm">次/分</string>
+    <string name="unit_mmHg">mmHg</string> <!-- 修正拼写错误 -->
+    <string name="unit_percent">%</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_kg">kg</string>
+    <string name="unit_hour">小时</string>
+    <string name="unit_step">步</string>
+
+    <!-- 告警 -->
+    <string name="emergency_call">紧急呼叫</string>
+    <string name="call_emergency_contact">呼叫紧急联系人</string>
+    <string name="alert_handled">已处理</string>
+    <string name="alert_unhandled">未处理</string>
+
+    <!-- 通用 -->
+    <string name="confirm">确认</string>
+    <string name="cancel">取消</string>
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+    <string name="edit">编辑</string>
+    <string name="loading">加载中…</string>
+    <string name="retry">重试</string>
+    <string name="no_data">暂无数据</string>
+    <string name="network_error">网络连接失败</string>
+
+    <!-- 添加缺失的默认值字符串 -->
+    <string name="default_time">00:00:00</string>
+    <string name="default_value">--</string>
+    <string name="default_blood_pressure_value">--/--</string>
+    <string name="last_update_default">更新时间: ——:——:——</string> <!-- 统一使用英文短横线 -->
+
+    <!-- 添加缺失的界面文本字符串 -->
+    <string name="refresh_data">刷新数据</string>
+    <string name="health_data_overview">健康数据概览</string>
+
+    <!-- 添加缺失的图标内容描述 -->
+    <string name="desc_heart_rate_icon">心率图标</string>
+    <string name="desc_blood_pressure_icon">血压图标</string>
+    <string name="desc_blood_oxygen_icon">血氧图标</string>
+    <string name="desc_temperature_icon">体温图标</string>
+
+
+    //res/layout/fragment_alerts.xml修改部分
+    <string name="no_alerts">暂无告警信息</string>
+    <string name="no_alerts_desc">无告警数据可显示</string>
+    <string name="tab_all">全部</string>
+    <string name="tab_other">其他</string>
+
+
+    //res/layout/fragment_ai_suggestion.xml修改部分
+    <string name="ai_assistant_title">AI健康助手</string>
+    <string name="refresh_button_desc">刷新数据</string>
+    <string name="health_score_title">综合健康评分</string>
+    <string name="good_health">健康状况良好</string>
+    <string name="normal_days_icon_desc">正常天数图标</string>
+    <string name="normal_days">正常天数</string>
+    <string name="abnormal_icon_desc">异常记录图标</string>
+    <string name="abnormal_records">异常记录</string>
+    <string name="improvement_icon_desc">改善趋势图标</string>
+    <string name="improvement_trend">改善趋势</string>
+    <string name="smart_health_suggestions">智能健康建议</string>
+    <string name="view_full_report">查看完整健康报告</string>
+
+    <!-- 新增内容描述和文本资源 -->
+    <string name="alert_level_icon_desc">警报级别图标</string>
+    <string name="mark_handled">标记处理</string>
+    <string name="heart_rate_anomaly">心率异常</string>
+    <string name="heart_rate_alert">心率异常提醒</string>
+    <string name="heart_rate_message">检测到心率过快，当前心率 110 次/分钟</string>
+
+    <!-- 内容描述 -->
+    <string name="avatar_description">用户头像</string>
+    <string name="personal_info_icon_desc">个人信息图标</string>
+    <string name="emergency_contact_icon_desc">紧急联系人图标</string>
+    <string name="health_profile_icon_desc">健康档案图标</string>
+    <string name="settings_icon_desc">设置图标</string>
+    <string name="about_icon_desc">关于图标</string>
+    <string name="more_options_desc">更多选项</string>
+
+    <!-- 文本内容 -->
+    <string name="user_name">用户名</string>
+    <string name="user_id">ID: ——</string>
+    <string name="personal_info">个人信息</string>
+    <string name="emergency_contact">紧急联系人</string>
+    <string name="health_profile">健康档案</string>
+    <string name="settings">设置</string>
+    <string name="about">关于</string>
+    <string name="logout">退出登录</string>
+
+    <string name="content_description_info_icon">信息详情图标</string>
+    <string name="heart_rate_description">查看心率数据</string>
+    <string name="blood_pressure_description">查看血压数据</string>
+    <!-- 健康数据分析页面字符串资源 -->
+    <string name="health_data_analysis">健康数据分析</string>
+    <string name="tab_layout_description">选择健康数据类型标签页</string>
+
+    <!-- 时间范围选择 -->
+    <string name="today">今天</string>
+    <string name="this_week">本周</string>
+    <string name="this_month">本月</string>
+
+    <!-- 统计信息标签 -->
+    <string name="current_value">当前</string>
+    <string name="average_value">平均</string>
+    <string name="max_value">最高</string>
+    <string name="min_value">最低</string>
+
+    <!-- 数据占位符 -->
+    <string name="no_data_placeholder">——</string>
+    <string name="monitor_fragment">Monitor Fragment</string>
+
+    <string name="edit_profile_title">编辑个人信息</string>
+    <string name="hint_name">姓名</string>
+    <string name="button_save">保存</string>
+
+    <!-- 健康档案页面资源 -->
+    <string name="health_record_title">健康档案</string>
+    <string name="basic_info">基本信息</string>
+    <string name="height_hint">身高 (cm)</string>
+    <string name="weight_hint">体重 (kg)</string>
+    <string name="age_hint">年龄</string>
+    <string name="physical_condition_hint">身体状态</string>
+    <string name="health_info">健康信息</string>
+    <string name="medical_history">过往病史</string>
+    <string name="medical_history_hint">如手术史、住院史等</string>
+    <string name="allergies">过敏史</string>
+    <string name="allergies_hint">如药物、食物过敏等</string>
+    <string name="chronic_diseases">慢性病史</string>
+    <string name="chronic_diseases_hint">如高血压、糖尿病等</string>
+    <string name="edit_button">编辑</string>
+    <string name="save_button">保存</string>
+    <string name="hint_phone">电话</string>
+    <string name="hint_relation">关系</string>\
+
+    <string name="health_record_prefix">健康档案：</string>
+    <string name="allergies_prefix">过敏(</string>
+    <string name="chronic_prefix">慢性病(</string>
+    <string name="no_records">暂无记录</string>
+    <string name="user_id_format">ID: %s</string>
+    <string name="contact_display_format">%1$s · %2$s</string>
+    <string name="choose_avatar_title">选择头像</string>
+    <string-array name="avatar_options">
+        <item>拍照</item>
+        <item>从相册选择</item>
+        <item>取消</item>
+    </string-array>
+    <string name="image_fetch_failed">图片获取失败</string>
+    <string name="image_decode_failed">图片解码失败</string>
+    <string name="image_load_failed">图片加载失败</string>
+    <string name="permission_denied">权限被拒绝，无法执行该操作</string>
+    <string name="no_camera_app">未找到相机应用</string>
+    <string name="no_gallery_app">未找到相册应用</string>
+    <string name="edit_contact_title">编辑紧急联系人</string>
+    <string name="name_required">请输入姓名</string>
+    <string name="valid_phone_required">请输入有效的电话号码</string>
+    <string name="relation_required">请输入关系</string>
+    <string name="contact_updated">紧急联系人已更新</string>
+    <string name="about_title">关于</string>
+    <string name="about_message">老年健康监护 v1.0.0\n\n专注于老年人健康监护的智能应用\n\n技术支持：天线宝宝团队</string>
+    <string name="ok">确定</string>
+    <string name="logout_title">退出登录</string>
+    <string name="logout_confirmation">确定要退出登录吗？</string>
+    <string name="logged_out">已退出登录</string>
+    <string name="system_settings">系统设置</string>
+    <string name="default_user_name">张三</string>
+
+    <string name="detailed_health_data">详细健康数据</string>
+    <string name="back_button_desc">返回按钮</string>
+
+    <string name="health_status_excellent">优秀</string>
+    <string name="health_status_good">良好</string>
+    <string name="health_status_fair">一般</string>
+    <string name="health_status_poor">差</string>
+    <string name="stat_value_days">%d天</string>
+    <string name="stat_value_times">%d次</string>
+    <string name="stat_value_rate">+%d%%</string>
+
+    <string name="daily_health_report_title">当日健康报告</string>
+    <string name="sample_date">2023年10月25日</string>
+    <string name="average_heart_rate_label">平均心率</string>
+    <string name="sample_heart_rate">78 bpm</string>
+    <string name="blood_pressure_label">血压</string>
+    <string name="sample_blood_pressure">125/80 mmHg</string>
+    <string name="detailed_data_label">详细数据</string>
+
+    <string name="weekly_report_title">周报告</string>
+
+    <!-- 日期范围 (中文格式) -->
+    <string name="weekly_date_range">2024年7月15日 - 21日</string>
+
+
+    <string name="monthly_report_title">Monthly Report</string>
+    <string name="monthly_date_range">July 2024</string>
+
+    <!-- 卡片标题 -->
+    <string name="avg_heart_rate">Average Heart Rate</string>
+    <string name="sleep_quality">Sleep Quality</string>
+    <!-- 心率默认值 -->
+    <string name="default_heart_rate">72 bpm</string>
+
+    <!-- 睡眠质量默认值 -->
+    <string name="default_sleep_quality">86%</string>
+    <!-- 图表区域 -->
+    <string name="health_data_chart">Health Data Chart</string>
+    <string name="connection_status">连接状态</string>
+
+    <!-- 添加以下字符串到 res/values/strings.xml -->
+    <string name="min_heart_rate_label">最小心率</string>
+    <string name="sample_min_heart_rate">--</string>
+    <string name="max_heart_rate_label">最大心率</string>
+    <string name="sample_max_heart_rate">--</string>
+    <string name="steps_total_label">步数总计</string>
+    <string name="sample_steps_total">--</string>
+    <string name="sleep_duration_label">睡眠时长</string>
+    <string name="sample_sleep_duration">--</string>
+    <string name="loading_date">加载日期中…</string>
+    <string name="current_date">当前日期: %s</string>
+
+    <!-- Tab标签 -->
+    <string name="tab_daily">当日报告</string>
+    <string name="tab_weekly">近一周</string>
+    <string name="tab_monthly">近一月</string>
+    <string name="tab_assessment">健康评估</string>
+
+    <!-- 日报标题 -->
+    <string name="daily_report_title">今日健康报告</string>
+
+    <!-- 统计卡片标题 -->
+    <string name="max_heart_rate">最大心率</string>
+    <string name="min_heart_rate">最小心率</string>
+    <string name="total_steps">总步数</string>
+    <string name="sleep_duration">睡眠时长</string>
+
+    <!-- 周选择 -->
+    <string name="select_week">选择周</string>
+
+    <!-- 日期按钮文本 -->
+    <string name="monday">周一\n——/——</string>
+    <string name="tuesday">周二\n——/——</string>
+    <string name="wednesday">周三\n——/——</string>
+    <string name="thursday">周四\n——/——</string>
+    <string name="friday">周五\n——/——</string>
+    <string name="saturday">周六\n——/——</string>
+    <string name="sunday">周日\n——/——</string>
+
+    <string name="date_range_placeholder">日期范围占位文本</string>
+    <string name="detailed_data">详细数据</string>
+
+    <string name="no_unhandled">没有未处理告警</string>
+    <string name="no_unhandled_urgent">没有需要紧急处理的告警</string>
+    <string name="no_handled">没有已处理告警</string>
+
+    <!-- 内容描述（可选） -->
+    <string name="tab_all_desc">所有告警标签</string>
+    <string name="tab_unhandled_all_desc">全部未处理告警标签</string>
+    <string name="tab_unhandled_desc">紧急未处理告警标签</string>
+    <string name="tab_handled_desc">已处理告警标签</string>
+    <string name="tab_unhandled">未处理</string>
+    <string name="tab_handled">已处理</string>
+    <!-- 无障碍描述 -->
+    <string name="access_title_alerts">告警中心标题</string>
+    <string name="access_tab_layout">告警分类标签栏</string>
+    <string name="access_tab_all">全部告警标签</string>
+    <string name="access_tab_unhandled">未处理告警标签</string>
+    <string name="access_tab_handled">已处理告警标签</string>
+    <string name="access_alerts_list">告警信息列表</string>
+    <string name="access_no_alerts">没有告警信息时的提示</string>
+
+    <!-- 摄像头状态文本 -->
+
+
+    <string name="play_text">播放</string>
+    <string name="pause_text">暂停</string>
+    <string name="recording_text">正在录制</string>
+    <string name="idle_text">未录制</string>
+
+    <string name="recording_time_format">录制中 %02d:%02d</string>
+
+    <string name="monitor_title">实时监控</string>
+    <string name="camera_selection">摄像头选择</string>
+    <string name="desc_play_pause">播放/暂停</string>
+    <string name="desc_record">录制</string>
+    <string name="desc_screenshot">截图</string>
+    <string name="desc_fullscreen">全屏</string>
+    <string name="camera_preparing">摄像头准备中---</string>
+
+
+    <!-- 摄像头相关 -->
+    <string name="emergency_call_cooldown">紧急呼叫冷却中，请稍后再试</string>
+    <string name="camera_preparing_status">摄像头准备中---</string>
+    <string name="recording_indicator">录制中 %02d:%02d</string>
+    <string name="back_camera">后置摄像头</string>
+    <string name="front_camera">前置摄像头</string>
+    <string name="camera_connected">已连接：%s</string>
+    <string name="camera_init_failed">摄像头初始化失败: %s</string>
+    <string name="camera_bind_failed">摄像头绑定失败: %s</string>
+
+    <!-- 操作结果 -->
+    <string name="screenshot_saved">截图已保存: %s</string>
+    <string name="screenshot_failed">截图失败: %s</string>
+    <string name="recording_saved">录制已保存: %s</string>
+    <string name="recording_failed">录制失败: %d</string>
+    <string name="recording_started">开始录制</string>
+
+    <!-- 其他 -->
+    <!-- 紧急呼叫相关字符串 -->
+    <string name="desc_health_monitor">健康监控</string>
+    <string name="fullscreen_feature">全屏功能</string>
+    <string name="permission_required">需要摄像头和麦克风权限</string>
+
+    <string name="emergency_countdown">紧急呼叫倒计时: %d秒</string>
+    <string name="calling_emergency">正在呼叫紧急联系人…</string>
+    <string name="emergency_call_started">正在拨打紧急电话</string>
+    <string name="call_failed_security">拨号失败：权限问题</string>
+    <string name="call_failed_general">无法拨打电话</string>
+    <string name="call_permission_denied">电话权限被拒绝，无法呼叫</string>
+
+    <string name="earthquake_alert_icon_desc">地震告警图标</string>
+    <string name="earthquake_icon_desc">地震警报图标</string>
+    <string name="magnitude_placeholder">震级: 6.5级</string>
+    <string name="earthquake_message">预计30秒后到达，强度VI度，请立即采取安全措施</string>
+    <string name="countdown_placeholder">倒计时: 25秒</string>
+    <string name="safety_guide">避险指南</string>
+    <string name="confirm_safe">确认安全</string>
+    <string name="time_placeholder">08_15_11:20</string>
+    <string name="earthquake_title">地震预警</string>
+</resources>

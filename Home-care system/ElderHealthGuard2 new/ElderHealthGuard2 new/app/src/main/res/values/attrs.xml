@@ -1,0 +1,4 @@
+<resources>
+    <!-- 定义警告文本颜色属性 -->
+    <attr name="textColorWarning" format="color|reference" />
+</resources>

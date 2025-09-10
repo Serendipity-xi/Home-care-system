@@ -1,0 +1,18 @@
+<!-- res/drawable/ic_blood_pressure.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M12,4C7.31,4 4,7.31 4,12s3.31,8 8,8 8,-3.31 8,-8S16.69,4 12,4z"
+        android:strokeWidth="1"
+        android:strokeColor="#000000"/>
+
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M16,8v10h-4V8h4m-1.5,-1.5h-1v13h1v-13z"/>
+</vector>

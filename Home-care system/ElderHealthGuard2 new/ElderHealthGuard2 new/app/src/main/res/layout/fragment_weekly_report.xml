@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- 标题栏 -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="#7209B7">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/titleText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/weekly_report_title"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/dateRangeText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/weekly_date_range"
+                android:textColor="#E0D0FF"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- 周选择器区域 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="16dp"
+        android:padding="8dp">
+        
+        <!-- 周选择按钮 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/selectWeekButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/select_week"
+            app:icon="@drawable/ic_calendar"
+            app:iconGravity="start"
+            app:iconPadding="8dp"
+            app:iconTint="@color/white"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"/>
+            
+        <!-- 周范围显示 -->
+        <TextView
+            android:id="@+id/weekRangeText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:padding="8dp"
+            tools:text="04/22 - 04/28"/>
+    </LinearLayout>
+
+    <!-- 日期选择器 -->
+    <HorizontalScrollView
+        android:id="@+id/dateScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="#E0E0E0"
+        android:padding="8dp"
+        style="?android:attr/buttonBarStyle">
+
+        <LinearLayout
+            android:id="@+id/dateContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+            
+            <!-- 周一按钮 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMonday"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                app:cornerRadius="24dp"
+                tools:text="周一\n04/22"/>
+            
+            <!-- 周二按钮 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTuesday"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                app:cornerRadius="24dp"
+                tools:text="周二\n04/23"/>
+            
+            <!-- 周三按钮 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnWednesday"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                app:cornerRadius="24dp"
+                tools:text="周三\n04/24"/>
+            
+            <!-- 周四按钮 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnThursday"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                app:cornerRadius="24dp"
+                tools:text="周四\n04/25"/>
+            
+            <!-- 周五按钮 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnFriday"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                app:cornerRadius="24dp"
+                tools:text="周五\n04/26"/>
+            
+            <!-- 周六按钮 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSaturday"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                app:cornerRadius="24dp"
+                tools:text="周六\n04/27"/>
+            
+            <!-- 周日按钮 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSunday"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                app:cornerRadius="24dp"
+                tools:text="周日\n04/28"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- 加载状态 -->
+    <ProgressBar
+        android:id="@+id/loadingProgress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="24dp"
+        android:visibility="gone"
+        style="?android:attr/progressBarStyleLarge"/>
+
+    <!-- 每日数据卡片 -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/dailyDataRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="16dp"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        tools:listitem="@layout/item_weekly_data"/>
+</LinearLayout>

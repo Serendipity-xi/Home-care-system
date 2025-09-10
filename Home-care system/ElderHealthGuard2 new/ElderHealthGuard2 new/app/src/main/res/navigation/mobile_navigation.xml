@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.elderhealth.guardian.ui.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home">
+        <!-- Empty action if needed -->
+        <action
+            android:id="@+id/action_navigation_home_to_navigation_dashboard"
+             />
+    </fragment>
+
+
+    
+    <fragment
+        android:id="@+id/alertsFragment"
+        android:name="com.elderhealth.guardian.ui.alerts.AlertsFragment"
+        android:label="fragment_alerts"
+        tools:layout="@layout/fragment_alerts" >
+        <action
+            android:id="@+id/action_alertsFragment_to_navigation_notifications"
+             />
+    </fragment>
+    
+    <fragment
+        android:id="@+id/aiSuggestionFragment2"
+        android:name="com.elderhealth.guardian.ui.ai.AiSuggestionFragment"
+        android:label="fragment_ai_suggestion"
+        tools:layout="@layout/fragment_ai_suggestion" >
+        <action
+            android:id="@+id/action_aiSuggestionFragment2_to_alertsFragment"
+            app:destination="@id/alertsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/healthFragment"
+        android:name="com.elderhealth.guardian.ui.health.HealthFragment"
+        android:label="fragment_health"
+        tools:layout="@layout/fragment_health" />
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.elderhealth.guardian.ui.profile.ProfileFragment"
+        android:label="fragment_profile"
+        tools:layout="@layout/fragment_profile" />
+</navigation>

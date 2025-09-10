@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_default"
+    tools:context=".ui.home.HomeFragment">
+
+    <!-- 使用ConstraintLayout替换LinearLayout解决布局保真度问题 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- 顶部时间和刷新卡片 -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_time"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <!-- 时间显示 - 修复对比度问题 -->
+                <TextView
+                    android:id="@+id/tv_current_time"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="start|center_vertical"
+                    android:text="@string/default_time"
+                    android:textColor="@color/text_primary_dark"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+                <!-- 连接状态指示器 -->
+                <!-- 修复1：添加本地字符串资源 -->
+                <!-- 修复2：使用可用的离线图标 -->
+                <ImageView
+                    android:id="@+id/iv_connection_status"
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginTop="8dp"
+                    android:contentDescription="@string/connection_status"
+                    android:src="@drawable/ic_offline" />
+                
+                <!-- 刷新按钮 - 修复宽度问题 -->
+                <Button
+                    android:id="@+id/btn_refresh"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minWidth="48dp" 
+                    android:minHeight="48dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:gravity="end|center_vertical"
+                    android:text="@string/refresh_data"
+                    android:textColor="@color/primary_dark" /> 
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- 健康数据概览标题 - 修复对比度问题 -->
+        <TextView
+            android:id="@+id/tv_overview_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/health_data_overview"
+            android:textColor="@color/text_primary_dark" 
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/card_time" />
+
+        <!-- 健康数据卡片 -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_health_data"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="2dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_overview_title">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:baselineAligned="false"> 
+
+                <!-- 第一行：心率和血压 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:baselineAligned="false">
+
+                    <!-- 心率 - 增加标签文本对比度 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="8dp">
+
+                        <ImageView
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:src="@drawable/ic_heart_rate"
+                            android:contentDescription="@string/desc_heart_rate_icon"
+                            app:tint="@color/heart_rate_dark" 
+                            android:importantForAccessibility="yes" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="@string/heart_rate"
+                            android:textColor="@color/text_secondary_dark" 
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:id="@+id/tv_heart_rate"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="@string/default_value"
+                            android:textColor="@color/text_primary_dark" 
+                            android:textSize="24sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/unit_bpm"
+                            android:textColor="@color/text_hint_dark" 
+                            android:textSize="12sp" />
+
+                    </LinearLayout>
+
+                    <!-- 血压 - 增加标签文本对比度 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="8dp">
+
+                        <ImageView
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:src="@drawable/ic_blood_pressure"
+                            android:contentDescription="@string/desc_blood_pressure_icon"
+                            app:tint="@color/blood_pressure_dark" 
+                            android:importantForAccessibility="yes" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="@string/blood_pressure"
+                            android:textColor="@color/text_secondary_dark" 
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:id="@+id/tv_blood_pressure"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="@string/default_blood_pressure_value"
+                            android:textColor="@color/text_primary_dark"
+                            android:textSize="24sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/unit_mmHg"
+                            android:textColor="@color/text_hint_dark" 
+                            android:textSize="12sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- 分割线 - 增加对比度 -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="8dp"
+                    android:background="@color/divider_dark" />
+
+                <!-- 第二行：血氧和体温 - 增加标签文本对比度 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:baselineAligned="false">
+
+                    <!-- 血氧 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="8dp">
+
+                        <ImageView
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:src="@drawable/ic_blood_oxygen"
+                            android:contentDescription="@string/desc_blood_oxygen_icon"
+                            app:tint="@color/blood_oxygen_dark" 
+                            android:importantForAccessibility="yes" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="@string/blood_oxygen"
+                            android:textColor="@color/text_secondary_dark"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:id="@+id/tv_blood_oxygen"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="@string/default_value"
+                            android:textColor="@color/text_primary_dark" 
+                            android:textSize="24sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/unit_percent"
+                            android:textColor="@color/text_hint_dark" 
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <!-- 体温 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="8dp">
+
+                        <ImageView
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:src="@drawable/ic_temperature"
+                            android:contentDescription="@string/desc_temperature_icon"
+                            app:tint="@color/temperature_dark" 
+                            android:importantForAccessibility="yes" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="@string/temperature"
+                            android:textColor="@color/text_secondary_dark" 
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:id="@+id/tv_temperature"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="@string/default_value"
+                            android:textColor="@color/text_primary_dark" 
+                            android:textSize="24sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/unit_celsius"
+                            android:textColor="@color/text_hint_dark" 
+                            android:textSize="12sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- 更新时间 - 增加对比度 -->
+                <TextView
+                    android:id="@+id/tv_last_update"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/last_update_default"
+                    android:textColor="@color/text_secondary_dark" 
+                    android:textSize="12sp" />
+            </LinearLayout>
+         </androidx.cardview.widget.CardView>
+
+        <!-- 紧急呼叫按钮 - 修复对比度和宽度问题 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_emergency_call"
+            android:layout_width="wrap_content"
+            android:layout_height="80dp"
+            android:minWidth="240dp" 
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/error_dark" 
+            android:text="@string/emergency_call"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:cornerRadius="40dp"
+            app:icon="@drawable/ic_emergency_call"
+            app:iconGravity="textStart"
+            app:iconSize="32dp"
+            app:iconTint="@color/white"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/card_health_data" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 定义应用主题 -->
+    <style name="Theme.ElderHealthGuard" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- 自定义主题属性 -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+    </style>
+    <!-- 圆形图片样式 -->
+    <style name="CircleImageStyle">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- TabLayout文字样式 -->
+    <style name="TabLayoutTextAppearance" parent="TextAppearance.AppCompat.Small">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="textAllCaps">true</item>
+    </style>
+
+    <!-- 星期按钮样式 -->
+    <style name="WeekDayButton">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <!-- 控制按钮样式 - 修复 -->
+    <style name="ControlButtonStyle">
+        <item name="android:layout_width">64dp</item>
+        <item name="android:layout_height">64dp</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:background">@drawable/btn_bg</item>
+        <item name="android:tint">#FF000000</item> <!-- 使用硬编码颜色值 -->
+    </style>
+
+    <!-- 地震预警标签背景 -->
+
+
+    <!-- 文本按钮样式 -->
+    <style name="TextButton.Primary" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:textColor">@color/purple_500</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:padding">8dp</item>
+    </style>
+
+    <style name="TextButton.Red" parent="TextButton.Primary">
+        <item name="android:textColor">@color/card_icon_abnormal</item>
+    </style>
+</resources>

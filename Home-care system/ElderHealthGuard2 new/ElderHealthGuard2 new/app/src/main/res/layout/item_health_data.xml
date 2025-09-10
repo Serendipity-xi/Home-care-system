@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:background="?attr/selectableItemBackground">
+
+    <!-- 时间列 -->
+    <TextView
+        android:id="@+id/tv_time"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:textSize="14sp"
+        android:textColor="@color/text_primary"
+        android:ellipsize="end"
+        android:maxLines="1"/>
+
+    <!-- 心率列 -->
+    <TextView
+        android:id="@+id/tv_heart_rate"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textSize="14sp"
+        android:textColor="@color/text_primary"
+        android:gravity="center"
+        android:ellipsize="end"
+        android:maxLines="1"/>
+
+    <!-- 血压列 -->
+    <TextView
+        android:id="@+id/tv_blood_pressure"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:textSize="14sp"
+        android:textColor="@color/text_primary"
+        android:gravity="center"
+        android:ellipsize="end"
+        android:maxLines="1"/>
+
+    <!-- 血氧列 -->
+    <TextView
+        android:id="@+id/tv_blood_oxygen"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textSize="14sp"
+        android:textColor="@color/text_primary"
+        android:gravity="center"
+        android:ellipsize="end"
+        android:maxLines="1"/>
+
+    <!-- 体温列 -->
+    <TextView
+        android:id="@+id/tv_temperature"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textSize="14sp"
+        android:textColor="@color/text_primary"
+        android:gravity="center"
+        android:ellipsize="end"
+        android:maxLines="1"/>
+
+    <!-- 步数列 -->
+    <TextView
+        android:id="@+id/tv_steps"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textSize="14sp"
+        android:textColor="@color/text_primary"
+        android:gravity="center"
+        android:ellipsize="end"
+        android:maxLines="1"/>
+
+    <!-- 睡眠列 -->
+    <TextView
+        android:id="@+id/tv_sleep"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textSize="14sp"
+        android:textColor="@color/text_primary"
+        android:gravity="center"
+        android:ellipsize="end"
+        android:maxLines="1"/>
+</LinearLayout>
